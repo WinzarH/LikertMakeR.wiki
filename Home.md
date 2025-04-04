@@ -6,7 +6,23 @@ LikertMakeR is available on CRAN. This GitHub repository is for updates that hav
 
 ## updates
 
-#### February 2024
+### March 2025
+
+Now in Version 1.0.0
+
+most functions completed.
+
+#### Next Steps
+
+ - a function for generating data from Repeated-measures ANOVA summary statistics
+
+ - speeding up things
+
+ - a blog post documenting the package and key functions
+
+ 
+
+### February 2024
 
 I added a new function, **_lcor_C()_**, which is an implementation of _lcor()_ written in **C++**. 
 
@@ -14,7 +30,7 @@ I added a new function, **_lcor_C()_**, which is an implementation of _lcor()_ w
 
 I intend to replace the current _lcor()_ with this function in the next **CRAN** submission.
 
-## Next steps
+#### Next steps
 
 I'm making progress on:
 
